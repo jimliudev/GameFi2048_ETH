@@ -1,0 +1,66 @@
+# Dependencies
+node_modules/
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# Hardhat files
+cache/
+artifacts/
+typechain/
+typechain-types/
+
+# Foundry files
+out/
+cache_forge/
+broadcast/
+
+# Environment variables
+.env
+.env.local
+.env.*.local
+
+# IDEs
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.DS_Store
+
+# Coverage reports
+coverage/
+coverage.json
+*.lcov
+
+# Gas reports
+gasReporterOutput.json
+
+# Tenderly
+tenderly.yaml
+
+# Logs
+*.log
+logs/
+
+# Build artifacts
+dist/
+build/
+
+# OpenZeppelin CLI files
+.openzeppelin/
+deployments/
+
+# Certora
+certora/
+
+# Slither
+slither.db.json
+
+# Mythril
+.mythril/
+
+# Misc
+*.bak
+*.tmp
+
